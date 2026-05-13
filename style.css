@@ -1,0 +1,74 @@
+/* Basic Reset & Styling */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.auth-container {
+    position: relative;
+    width: 350px;
+    height: 450px;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    position: absolute;
+    width: 100%;
+    transition: all 0.4s ease;
+    backface-visibility: hidden;
+}
+
+/* Hide the checkbox */
+.toggle-input { display: none; }
+
+/* Toggle Logic: If checkbox is NOT checked, show Login, hide Register */
+.register-form { 
+    opacity: 0; 
+    transform: translateY(20px); 
+    pointer-events: none; 
+}
+
+/* Toggle Logic: If checkbox IS checked, hide Login, show Register */
+.toggle-input:checked ~ .login-form {
+    opacity: 0;
+    transform: translateY(-20px);
+    pointer-events: none;
+}
+
+.toggle-input:checked ~ .register-form {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: all;
+}
+
+/* Form Styling */
+h2 { color: #333; margin-bottom: 1.5rem; text-align: center; }
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box; /* Important for padding */
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.link { color: #4a90e2; cursor: pointer; font-weight: bold; }

@@ -1,0 +1,9 @@
+CREATE DATABASE Authentication_System;
+USE Authentication_System;
+
+CREATE TABLE users (
+  ID INT PRIMARY KEY AUTO_INCREMENT,
+  Username VARCHAR(255) NOT NULL,
+  Email VARCHAR(255) NOT NULL,
+  Pass VARCHAR(255) NOT NULL
+)
